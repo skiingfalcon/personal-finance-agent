@@ -8,3 +8,16 @@ wheels/
 
 # Virtual environments
 .venv
+
+# OS
+.DS_Store
+
+# Local caches (merchant categorization cache, etc.)
+.cache/
+
+# Personal bank activity exports (never commit real financial data)
+sample_data/activity-*.csv
+
+# Streamlit agent-skill symlinks (environment-specific, auto-installed)
+.agents/skills/developing-with-streamlit
+.claude/skills/developing-with-streamlit
